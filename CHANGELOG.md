@@ -2,6 +2,16 @@
 
 What changed in each shared version of Ronnie's AppStore, newest first.
 
+## 0.1.22 · 23 December 2026
+
+- It's a real desktop app now, with its own window, a new look and a new logo. This replaces the terminal version, and yay still opens it
+- Every app has its own page, with a big screenshot, install counts and who made it
+- Apps install in a window inside the app, so there's no terminal to go back to
+- A featured app every day, and eight colour themes
+- It's in your app menu
+- Installed now shows apps from Arch's own repos too, such as Discord and Steam
+- Search and updates still work when the AUR is down
+
 ## 0.1.20 · 23 December 2026
 
 - Flathub logos now download properly on PCs that do not have them saved already
