@@ -2,6 +2,11 @@
 
 What changed in each shared version of Ronnie's AppStore, newest first.
 
+## 0.1.19 · 23 December 2026
+
+- On other distros, the apps now show even before Flatpak is installed
+- No more warning when it starts on Debian 12, Ubuntu 22.04 and Mint 21
+
 ## 0.1.18 · 23 December 2026
 
 - Works on other distros too: Ubuntu, Debian, Mint, Fedora, openSUSE and Bazzite get Flathub and AppImages

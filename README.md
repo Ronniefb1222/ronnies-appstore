@@ -62,7 +62,7 @@ On Arch, `yay` opens the app store only on its own. With anything after it, such
 | openSUSE | Flathub, AppImages | zypper |
 | Bazzite, Silverblue, Kinoite | Flathub, AppImages | rpm-ostree |
 
-Tested so far on CachyOS, Garuda and Ubuntu 24.04. The AUR only works on Arch-based systems. Some AppImages need FUSE 2, which newer systems leave out; on Ubuntu 24.04 it's `sudo apt install libfuse2t64`.
+Tested on CachyOS, Garuda, Ubuntu 22.04 and 24.04, Debian 12 and 13, and Fedora 42 and 44. The AUR only works on Arch-based systems. Some AppImages need FUSE 2, which newer systems leave out; on Ubuntu 24.04 it's `sudo apt install libfuse2t64`.
 
 ## Terminals
 
