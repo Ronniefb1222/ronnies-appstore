@@ -2,6 +2,10 @@
 
 What changed in each shared version of Ronnie's AppStore, newest first.
 
+## 0.1.20 · 23 December 2026
+
+- Flathub logos now download properly on PCs that do not have them saved already
+
 ## 0.1.19 · 23 December 2026
 
 - On other distros, the apps now show even before Flatpak is installed
