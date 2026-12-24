@@ -6,7 +6,7 @@
 
 **One app store for Linux and Android: Flathub, AppImages, the AUR and Arch repos on your PC, and F-Droid apps on your phone.**
 
-[![Version](https://img.shields.io/github/v/release/ronniefletcher012-blip/ronnies-appstore?label=version&color=1abc9c)](https://github.com/ronniefletcher012-blip/ronnies-appstore/releases/latest)
+[![Version](https://img.shields.io/github/v/release/Ronniefb1222/ronnies-appstore?label=version&color=1abc9c)](https://github.com/Ronniefb1222/ronnies-appstore/releases/latest)
 ![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Android-1d99f3)
 ![Made with Rust](https://img.shields.io/badge/made%20with-Rust-f67400)
 
@@ -25,7 +25,7 @@
 For a 64-bit Intel or AMD PC. Update your system first, then run this in a terminal:
 
 ```sh
-curl -Lo /tmp/ronnies-appstore https://github.com/ronniefletcher012-blip/ronnies-appstore/releases/latest/download/ronnies-appstore && chmod +x /tmp/ronnies-appstore && /tmp/ronnies-appstore --setup
+curl -Lo /tmp/ronnies-appstore https://github.com/Ronniefb1222/ronnies-appstore/releases/latest/download/ronnies-appstore && chmod +x /tmp/ronnies-appstore && /tmp/ronnies-appstore --setup
 ```
 
 It's then in your app menu as **Ronnie's AppStore**. In a new terminal window you can also type `yay` on Arch-based systems, or `appstore` on anything else.
