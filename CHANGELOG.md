@@ -44,6 +44,10 @@ The Android app has its own version numbers.
 
 # PC
 
+## 0.1.34 · 24 December 2026
+
+- Small fixes and improvements
+
 ## 0.1.33 · 24 December 2026
 
 - Request a feature and Report a bug are inside the app now: write it, press Send, and you never leave the app
