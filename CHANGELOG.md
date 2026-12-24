@@ -8,6 +8,10 @@ What changed in each version of Ronnie's AppStore, newest first.
 
 The Android app has its own version numbers.
 
+### 0.1.7 · 24 December 2026
+
+- Request a feature and Report a bug are inside the app now: write it, tap Send, and you never leave the app
+
 ### 0.1.6 · 24 December 2026
 
 - Seven new themes: Gold, Neon, Ice, Cherry, Coffee, Cream and Glass
@@ -39,6 +43,11 @@ The Android app has its own version numbers.
 - First version that opens on a real phone, with apps from F-Droid
 
 # PC
+
+## 0.1.33 · 24 December 2026
+
+- Request a feature and Report a bug are inside the app now: write it, press Send, and you never leave the app
+- What's new also shows the Android versions, in a part of their own
 
 ## 0.1.31 · 24 December 2026
 
