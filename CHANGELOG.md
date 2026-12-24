@@ -55,3 +55,15 @@ What changed in each shared version of Ronnie's AppStore, newest first.
 ## 0.1.16 · 23 December 2026
 
 - First shared version
+
+## Before GitHub · 23 November to 23 December 2026
+
+- Versions 1 to 4, 23 November: the first version, then key shortcuts, then all in Rust
+- Version 5, 24 November: encrypted and signed
+- Version 6, 27 November: named Ronnie AUR
+- Versions 7 to 9, 23 December: apps on your Desktop show in Installed and Updates with their real logos, and the installer is made in Rust
+- Version 10, 23 December: renamed Ronnie's AppStore
+- Version 11, 23 December: its folders have the new name too
+- Version 12, 23 December: a logo fix
+- Version 13, 23 December: every build gets its own version number
+- Versions 14 and 15, 23 December: the last builds before it was shared, with nothing new
