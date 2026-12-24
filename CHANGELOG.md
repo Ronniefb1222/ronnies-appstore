@@ -1,6 +1,44 @@
 # Changelog
 
-What changed in each shared version of Ronnie's AppStore, newest first.
+What changed in each version of Ronnie's AppStore, newest first.
+
+**Jump to:** [Android](#android) · [PC](#pc)
+
+# Android
+
+The Android app has its own version numbers.
+
+### 0.1.6 · 24 December 2026
+
+- Seven new themes: Gold, Neon, Ice, Cherry, Coffee, Cream and Glass
+- Glass is see-through: your wallpaper shows behind the app, blurred if your phone allows it
+
+### 0.1.5 · 24 December 2026
+
+- New versions of the app go in by themselves when you leave it, from Android 12 on
+
+### 0.1.4 · 24 December 2026
+
+- First Android version on GitHub
+- Looks for a new version each time you open it
+- Half the size to download: 9 MB instead of 18
+
+### 0.1.3 · 24 December 2026
+
+- If Android's install question can't come up because you're in another app, it shows when you come back
+
+### 0.1.2 · 24 December 2026
+
+- A new look, made for phones
+- More apps: IzzyOnDroid as well as F-Droid
+- Eight colour themes, favourites and history
+- Request a feature and Report a bug in the menu
+
+### 0.1.1 · 24 December 2026
+
+- First version that opens on a real phone, with apps from F-Droid
+
+# PC
 
 ## 0.1.31 · 24 December 2026
 
