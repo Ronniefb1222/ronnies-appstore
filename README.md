@@ -10,7 +10,7 @@
 ![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Android-1d99f3)
 ![Made with Rust](https://img.shields.io/badge/made%20with-Rust-f67400)
 
-[Install](#install) · [Features](#features) · [Devices](#supported-devices) · [Distros](#distros) · [Updates and safety](#updates-and-safety) · [Changelog](CHANGELOG.md) · [Uninstall](#uninstall)
+[Install](#install) · [Features](#features) · [Devices](#supported-devices) · [Distros](#distros) · [Updates and safety](#updates-and-safety) · [Changelog](CHANGELOG.md) · [Handbook](https://github.com/Ronniefb1222/ronnies-appstore/releases/download/handbook/Ronnies-AppStore-Handbook.pdf) · [Uninstall](#uninstall)
 
 [![Request a feature](https://img.shields.io/badge/Request_a_feature-1abc9c?style=for-the-badge)](https://github.com/Ronniefb1222/ronnies-appstore/issues/new?title=Feature%3A%20&body=What%20would%20you%20like%20the%20app%20to%20do%3F%0A%0A) [![Report a bug](https://img.shields.io/badge/Report_a_bug-c0392b?style=for-the-badge)](https://github.com/Ronniefb1222/ronnies-appstore/issues/new?title=Bug%3A%20&body=What%20went%20wrong%2C%20and%20what%20were%20you%20doing%3F%0A%0A%0A%0AYour%20device%20and%20system%3A%20%0AApp%20version%3A%20)
 
