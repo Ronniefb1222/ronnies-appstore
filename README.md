@@ -99,7 +99,7 @@ The desktop version has been tested on Ubuntu 24.04 and Fedora 44; it starts on 
 
 ## Updates and safety
 
-- **Updates itself.** It looks for a new version when you open it. The new one is used from the next time you open it.
+- **Updates itself.** It looks for a new version when you open it, and every half hour while it's open. Click **Restart to update** when it shows, or get the new one the next time you open it.
 - **Changelog.** After an update the app shows what's new. Every version is in the [changelog](CHANGELOG.md).
 - **Signed.** Every update is signed, and one that doesn't match the signature is refused.
 - **No surprises.** You see every command first, and yay, pacman and Flatpak ask again before they change anything.

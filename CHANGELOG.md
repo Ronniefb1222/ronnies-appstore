@@ -2,6 +2,11 @@
 
 What changed in each shared version of Ronnie's AppStore, newest first.
 
+## 0.1.31 · 24 December 2026
+
+- Updates of the app itself also arrive on slow connections, and it looks for them every half hour while it is open
+- A Restart to update button shows when a new version is ready
+
 ## 0.1.30 · 24 December 2026
 
 - Seven new themes: Gold, Neon, Ice, Cherry, Coffee, Cream and Glass
