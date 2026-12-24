@@ -7,7 +7,7 @@
 **One app store for Linux: Flathub and AppImages on any distro, plus the AUR and repos on Arch.**
 
 [![Version](https://img.shields.io/github/v/release/ronniefletcher012-blip/ronnies-appstore?label=version&color=1abc9c)](https://github.com/ronniefletcher012-blip/ronnies-appstore/releases/latest)
-![Platform](https://img.shields.io/badge/platform-Linux%20x86__64-1d99f3)
+![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Android%20soon-1d99f3)
 ![Made with Rust](https://img.shields.io/badge/made%20with-Rust-f67400)
 
 [Install](#install) · [Features](#features) · [Distros](#distros) · [Updates and safety](#updates-and-safety) · [Changelog](CHANGELOG.md) · [Uninstall](#uninstall)
