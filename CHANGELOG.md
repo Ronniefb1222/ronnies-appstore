@@ -2,6 +2,12 @@
 
 What changed in each shared version of Ronnie's AppStore, newest first.
 
+## 0.1.27 · 24 December 2026
+
+- Request a feature and Report a bug in the side bar: they open a form on GitHub, partly filled in
+- Claude's real logo shows, even before it's installed
+- The side bar fits in small windows
+
 ## 0.1.26 · 24 December 2026
 
 - Small fixes and improvements
