@@ -2,6 +2,12 @@
 
 What changed in each shared version of Ronnie's AppStore, newest first.
 
+## 0.1.30 · 24 December 2026
+
+- Seven new themes: Gold, Neon, Ice, Cherry, Coffee, Cream and Glass
+- Glass is see-through: what is behind the window shows through it
+- The dock and title bar show the app's icon wherever it's opened from
+
 ## 0.1.27 · 24 December 2026
 
 - Request a feature and Report a bug in the side bar: they open a form on GitHub, partly filled in

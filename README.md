@@ -60,7 +60,7 @@ Apps come from F-Droid and IzzyOnDroid. The app updates itself.
 | **AppImages on your Desktop** | Finds the GitHub page they came from, and swaps in the newest version |
 | **Undo** (Arch) | Go back to an older version that's still saved on your PC |
 | **Clean-up** | Clear out unused Flatpak parts and, on Arch, unused packages, old downloads and build files |
-| **Themes** | Eight colour themes, light and dark |
+| **Themes** | 15 colour themes, light and dark, and a see-through one |
 | **Light on your PC** | About 60 MB of memory in a normal window |
 | **Keyboard or mouse** | Use whichever you like, and press `?` for the full list of keys |
 
