@@ -44,6 +44,10 @@ The Android app has its own version numbers.
 
 # PC
 
+## 0.1.35 · 24 December 2026
+
+- Installed also shows programs you added to your app menu yourself
+
 ## 0.1.34 · 24 December 2026
 
 - Small fixes and improvements
