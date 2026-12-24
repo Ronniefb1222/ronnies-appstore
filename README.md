@@ -4,7 +4,7 @@
 
 # Ronnie's AppStore
 
-**One app store for Linux: Flathub and AppImages on any distro, plus the AUR and repos on Arch.**
+**One app store for Linux and Android: Flathub, AppImages, the AUR and Arch repos on your PC, and F-Droid apps on your phone.**
 
 [![Version](https://img.shields.io/github/v/release/ronniefletcher012-blip/ronnies-appstore?label=version&color=1abc9c)](https://github.com/ronniefletcher012-blip/ronnies-appstore/releases/latest)
 ![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Android-1d99f3)
