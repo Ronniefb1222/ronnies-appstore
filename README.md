@@ -55,6 +55,16 @@ On Arch, `yay` opens the app store only on its own. With anything after it, such
 </tr>
 </table>
 
+## Supported devices
+
+| Device | Works? |
+|---|---|
+| Linux PC or laptop, 64-bit Intel or AMD | ✅ Yes |
+| Android phone or tablet, Android 8 or newer, 64-bit | 🔜 Coming soon |
+| Raspberry Pi and other ARM computers | ❌ No |
+| Windows | ❌ No |
+| Mac, iPhone and iPad | ❌ No |
+
 ## Distros
 
 | System | Apps in the store | **Update all** also updates the system with |
