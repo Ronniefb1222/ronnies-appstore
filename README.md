@@ -92,4 +92,8 @@ Then remove the shortcut:
 
 ---
 
-<div align="center"><sub>Made by Ronnie Fletcher and Claude. Not connected with Arch Linux, Flathub or the yay project.</sub></div>
+<div align="center">
+
+<a href="https://slint.dev"><img src="https://raw.githubusercontent.com/slint-ui/slint/master/logo/MadeWithSlint-logo-whitebg.png" width="130" alt="Made with Slint"></a>
+
+<sub>Made by Ronnie Fletcher and Claude. Not connected with Arch Linux, Flathub or the yay project.</sub></div>
