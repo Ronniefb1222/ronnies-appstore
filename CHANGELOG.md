@@ -2,6 +2,11 @@
 
 What changed in each shared version of Ronnie's AppStore, newest first.
 
+## 0.1.25 · 24 December 2026
+
+- A new logo: a black 3D shopping bag
+- Where yay is missing, the app now gets it by itself before the first install, or uses paru if that's there
+
 ## 0.1.24 · 24 December 2026
 
 - Small fixes and improvements

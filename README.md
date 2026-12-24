@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.svg" width="96" alt="">
+<img src="logo.png" width="120" alt="">
 
 # Ronnie's AppStore
 
@@ -82,7 +82,7 @@ AUR packages are made by users and aren't checked by Arch. Read the build script
 rm -f ~/.local/bin/ronnies-appstore ~/.local/bin/ronnies-appstore.old
 rm -rf ~/.cache/ronnies-appstore
 rm -f ~/.local/share/ronnies-appstore/{favourites.json,history.tsv,last-version,theme}
-rm -f ~/.local/share/applications/ronnies-appstore.desktop ~/.local/share/icons/hicolor/256x256/apps/ronnies-appstore.png
+rm -f ~/.local/share/applications/ronnies-appstore.desktop ~/.local/share/icons/hicolor/256x256/apps/ronnies-appstore*.png
 ```
 
 Then remove the shortcut:
