@@ -2,6 +2,12 @@
 
 What changed in each shared version of Ronnie's AppStore, newest first.
 
+## 0.1.23 · 24 December 2026
+
+- Apps kept on your Desktop can now be updated from the app: it downloads the newest from where they came from, checks it, swaps it in and deletes the old one
+- Any AppImage on your Desktop that came from GitHub is found by itself
+- The dock now shows the app's own name and icon while it's open
+
 ## 0.1.22 · 23 December 2026
 
 - It's a real desktop app now, with its own window, a new look and a new logo. This replaces the terminal version, and yay still opens it

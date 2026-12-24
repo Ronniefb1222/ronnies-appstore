@@ -37,6 +37,7 @@ On Arch, `yay` opens the app store only on its own. With anything after it, such
 | **Nothing hidden** | See the exact command before anything is installed, updated or removed |
 | **Read before you build** (Arch) | Open an AUR app's build script, and see what changed in it before you update |
 | **One update for everything** | Your system, Flatpaks and AppImages together, and the AUR on Arch |
+| **AppImages on your Desktop** | Finds the GitHub page they came from, and swaps in the newest version |
 | **Undo** (Arch) | Go back to an older version that's still saved on your PC |
 | **Clean-up** | Clear out unused Flatpak parts and, on Arch, unused packages, old downloads and build files |
 | **Themes** | Eight colour themes, light and dark |
