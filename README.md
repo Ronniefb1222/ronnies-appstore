@@ -7,7 +7,7 @@
 **One app store for Linux: Flathub and AppImages on any distro, plus the AUR and repos on Arch.**
 
 [![Version](https://img.shields.io/github/v/release/ronniefletcher012-blip/ronnies-appstore?label=version&color=1abc9c)](https://github.com/ronniefletcher012-blip/ronnies-appstore/releases/latest)
-![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Android%20soon-1d99f3)
+![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Android-1d99f3)
 ![Made with Rust](https://img.shields.io/badge/made%20with-Rust-f67400)
 
 [Install](#install) · [Features](#features) · [Devices](#supported-devices) · [Distros](#distros) · [Updates and safety](#updates-and-safety) · [Changelog](CHANGELOG.md) · [Uninstall](#uninstall)
@@ -20,7 +20,9 @@
 
 ## Install
 
-For Linux on a 64-bit Intel or AMD PC. Update your system first, then run this in a terminal:
+### Linux
+
+For a 64-bit Intel or AMD PC. Update your system first, then run this in a terminal:
 
 ```sh
 curl -Lo /tmp/ronnies-appstore https://github.com/ronniefletcher012-blip/ronnies-appstore/releases/latest/download/ronnies-appstore && chmod +x /tmp/ronnies-appstore && /tmp/ronnies-appstore --setup
@@ -29,6 +31,17 @@ curl -Lo /tmp/ronnies-appstore https://github.com/ronniefletcher012-blip/ronnies
 It's then in your app menu as **Ronnie's AppStore**. In a new terminal window you can also type `yay` on Arch-based systems, or `appstore` on anything else.
 
 On Arch, `yay` opens the app store only on its own. With anything after it, such as `yay -S firefox`, it works as it always has. If yay or Flatpak is missing, setup offers to get it for you.
+
+### Android
+
+For Android 8 or newer, 64-bit.
+
+1. On your phone, download [**RonniesAppStore.apk**](https://github.com/Ronniefb1222/ronnies-appstore/releases/download/android/RonniesAppStore.apk)
+2. Tap the downloaded file. If your phone says it can't install unknown apps, tap **Settings**, turn it on, and go back
+3. If Play Protect warns you, tap **More details**, then **Install anyway**. It does that with new apps it hasn't seen before
+4. Open **Ronnie's AppStore**. The first time, it downloads the app list, about 30 MB
+
+Apps come from F-Droid and IzzyOnDroid. The app updates itself.
 
 ## Features
 
@@ -62,7 +75,7 @@ On Arch, `yay` opens the app store only on its own. With anything after it, such
 | Device | Works? |
 |---|---|
 | Linux PC or laptop, 64-bit Intel or AMD | ✅ Yes |
-| Android phone or tablet, Android 8 or newer, 64-bit | 🔜 Coming soon |
+| Android phone or tablet, Android 8 or newer, 64-bit | ✅ Yes |
 | Raspberry Pi and other ARM computers | ❌ No |
 | Windows | ❌ No |
 | Mac, iPhone and iPad | ❌ No |
