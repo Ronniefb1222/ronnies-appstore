@@ -44,8 +44,8 @@ For Android 8 or newer, 64-bit.
 Apps come from F-Droid and IzzyOnDroid. The app updates itself.
 
 <picture>
-<source media="(max-width: 700px)" srcset="https://github.com/user-attachments/assets/4c555521-a0dd-49c5-81bd-04c3b5c4f0e2">
-<img src="https://github.com/user-attachments/assets/6549a248-f2ec-4d13-9a8d-1e6e01f738af" width="900" alt="The Android app: the front page, an app's own page, searching for music, and the menu with its colour themes">
+<source media="(max-width: 700px)" srcset="https://github.com/user-attachments/assets/5a60ae38-1aa9-46e7-b13e-18a8993b5095">
+<img src="https://github.com/user-attachments/assets/90d03936-8ab9-461e-88f4-8e8947f3f7d5" width="900" alt="The Android app: the front page, an app's own page, searching for music, and the menu with its colour themes">
 </picture>
 
 ## Features
